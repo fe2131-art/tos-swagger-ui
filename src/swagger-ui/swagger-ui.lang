@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Swagger UI TOS 7 Docker application.
+# File name MUST be: swagger-ui.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI 是 TerraMaster NAS 上的 OpenAPI 文档查看器：在单个容器中把 OpenAPI（Swagger）描述渲染为可交互的 API 文档。基于官方 Swagger UI 容器镜像打包（Apache-2.0）。它无状态，不保存任何数据；在顶部栏输入 OpenAPI 文档的 URL，默认显示公开的 Petstore 示例。浏览器会直接获取该描述，因此 API 服务器必须能从浏览器访问并允许跨源请求（CORS）。查看器无需登录且连接为明文 HTTP，任何能访问该端口的人都能打开它。请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 54 MB。"
+
+[zh-hk]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI 是 TerraMaster NAS 上的 OpenAPI 文件檢視器：在單個容器中把 OpenAPI（Swagger）描述渲染為可互動的 API 文件。基於官方 Swagger UI 容器映像打包（Apache-2.0）。它無狀態，不保存任何資料；在頂部欄輸入 OpenAPI 文件的 URL，預設顯示公開的 Petstore 範例。瀏覽器會直接取得該描述，因此 API 伺服器必須能從瀏覽器存取並允許跨來源請求（CORS）。檢視器無需登入且連線為明文 HTTP，任何能存取該連接埠的人都能開啟它。請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 54 MB。"
+
+[en-us]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI is an OpenAPI documentation viewer for your TerraMaster NAS: it renders an OpenAPI (Swagger) description as interactive API documentation in a single container. Packaged from the official Swagger UI container image (Apache-2.0). It is stateless and stores no data: enter the URL of an OpenAPI description in the top bar; the public Petstore example is shown by default. Your browser fetches the description directly, so the API server must be reachable from the browser and allow cross-origin requests (CORS). The viewer needs no login and the connection is plain HTTP, so anyone who can reach the port can open it. Trusted LAN only, never expose it to the internet. The first download is about 54 MB."
+
+[ko-kr]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI는 TerraMaster NAS용 OpenAPI 문서 뷰어로, 단일 컨테이너에서 OpenAPI(Swagger) 설명을 대화형 API 문서로 렌더링합니다. 공식 Swagger UI 컨테이너 이미지(Apache-2.0)로 패키징되었습니다. 상태를 저장하지 않으며 어떤 데이터도 보관하지 않습니다. 상단 바에 OpenAPI 설명의 URL을 입력하십시오. 기본값으로는 공개 Petstore 예제가 표시됩니다. 브라우저가 설명을 직접 가져오므로 API 서버는 브라우저에서 접근할 수 있어야 하고 교차 출처 요청(CORS)을 허용해야 합니다. 뷰어는 로그인이 필요 없고 연결은 평문 HTTP이므로 포트에 접근할 수 있는 누구나 열 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. 첫 다운로드는 약 54 MB입니다."
+
+[ja-jp]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI は TerraMaster NAS 上で動作する OpenAPI ドキュメントビューアで、単一のコンテナで OpenAPI（Swagger）定義を対話型 API ドキュメントとして表示します。公式 Swagger UI コンテナイメージ（Apache-2.0）でパッケージングされています。ステートレスでデータは一切保存しません。上部バーに OpenAPI 定義の URL を入力してください。既定では公開の Petstore サンプルが表示されます。定義はブラウザが直接取得するため、API サーバーはブラウザから到達でき、クロスオリジンリクエスト（CORS）を許可している必要があります。ビューアにログインは不要で接続は平文 HTTP のため、ポートに到達できる人は誰でも開くことができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。初回ダウンロードは約 54 MB です。"
+
+[de-de]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI ist ein OpenAPI-Dokumentations-Viewer für Ihr TerraMaster NAS: Er stellt eine OpenAPI-(Swagger-)Beschreibung als interaktive API-Dokumentation in einem einzigen Container dar. Gepackt aus dem offiziellen Swagger-UI-Container-Image (Apache-2.0). Er ist zustandslos und speichert keine Daten: Geben Sie die URL einer OpenAPI-Beschreibung in die obere Leiste ein; standardmäßig wird das öffentliche Petstore-Beispiel gezeigt. Ihr Browser lädt die Beschreibung direkt, daher muss der API-Server vom Browser erreichbar sein und Cross-Origin-Anfragen (CORS) erlauben. Der Viewer erfordert keine Anmeldung und die Verbindung ist unverschlüsseltes HTTP, sodass jeder, der den Port erreichen kann, ihn öffnen kann. Nur im vertrauenswürdigen LAN verwenden, niemals dem Internet aussetzen. Der erste Download beträgt etwa 54 MB."
+
+[fr-fr]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI est une visionneuse de documentation OpenAPI pour votre NAS TerraMaster : elle affiche une description OpenAPI (Swagger) sous forme de documentation d'API interactive, dans un seul conteneur. Packagé à partir de l'image de conteneur officielle Swagger UI (Apache-2.0). Elle est sans état et ne stocke aucune donnée : saisissez l'URL d'une description OpenAPI dans la barre supérieure ; l'exemple public Petstore est affiché par défaut. Votre navigateur récupère la description directement, donc le serveur d'API doit être accessible depuis le navigateur et autoriser les requêtes cross-origin (CORS). La visionneuse ne nécessite aucune connexion et la liaison est en HTTP en clair, donc quiconque peut atteindre le port peut l'ouvrir. Réseau local de confiance uniquement, ne l'exposez jamais à Internet. Le premier téléchargement est d'environ 54 Mo."
+
+[it-it]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI è un visualizzatore di documentazione OpenAPI per il tuo NAS TerraMaster: rende una descrizione OpenAPI (Swagger) come documentazione API interattiva in un singolo container. Pacchettizzato dall'immagine container ufficiale Swagger UI (Apache-2.0). È senza stato e non memorizza dati: inserisci l'URL di una descrizione OpenAPI nella barra superiore; per impostazione predefinita viene mostrato l'esempio pubblico Petstore. Il browser recupera la descrizione direttamente, quindi il server API deve essere raggiungibile dal browser e consentire richieste cross-origin (CORS). Il visualizzatore non richiede accesso e la connessione è HTTP in chiaro, quindi chiunque possa raggiungere la porta può aprirlo. Solo LAN fidata, non esporlo mai a Internet. Il primo download è di circa 54 MB."
+
+[es-es]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI es un visor de documentación OpenAPI para tu NAS TerraMaster: muestra una descripción OpenAPI (Swagger) como documentación de API interactiva en un solo contenedor. Empaquetado desde la imagen de contenedor oficial de Swagger UI (Apache-2.0). No tiene estado y no guarda datos: introduce la URL de una descripción OpenAPI en la barra superior; por defecto se muestra el ejemplo público Petstore. Tu navegador obtiene la descripción directamente, así que el servidor de la API debe ser accesible desde el navegador y permitir solicitudes de origen cruzado (CORS). El visor no requiere inicio de sesión y la conexión es HTTP sin cifrar, por lo que cualquiera que pueda llegar al puerto puede abrirlo. Solo en una LAN de confianza, nunca lo expongas a Internet. La primera descarga es de unos 54 MB."
+
+[hu-hu]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "A Swagger UI egy OpenAPI-dokumentációmegjelenítő a TerraMaster NAS-on: egyetlen konténerben interaktív API-dokumentációként jelenít meg egy OpenAPI- (Swagger-) leírást. A hivatalos Swagger UI konténerképből csomagolva (Apache-2.0). Állapotmentes, és nem tárol adatot: adja meg egy OpenAPI-leírás URL-jét a felső sávban; alapértelmezésként a nyilvános Petstore-példa jelenik meg. A böngésző közvetlenül tölti le a leírást, ezért az API-kiszolgálónak elérhetőnek kell lennie a böngészőből, és engedélyeznie kell a cross-origin kéréseket (CORS). A megjelenítőhöz nem kell bejelentkezés, és a kapcsolat titkosítatlan HTTP, így bárki megnyithatja, aki eléri a portot. Csak megbízható LAN-on használja, soha ne tegye ki az internetnek. Az első letöltés körülbelül 54 MB."
+
+[pl-pl]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI to przeglądarka dokumentacji OpenAPI dla NAS TerraMaster: w jednym kontenerze renderuje opis OpenAPI (Swagger) jako interaktywną dokumentację API. Spakowane z oficjalnego obrazu kontenera Swagger UI (Apache-2.0). Jest bezstanowa i nie przechowuje żadnych danych: wpisz adres URL opisu OpenAPI w górnym pasku; domyślnie pokazywany jest publiczny przykład Petstore. Przeglądarka pobiera opis bezpośrednio, więc serwer API musi być osiągalny z przeglądarki i zezwalać na żądania cross-origin (CORS). Przeglądarka nie wymaga logowania, a połączenie to zwykły HTTP, więc każdy, kto może dotrzeć do portu, może ją otworzyć. Tylko zaufana sieć LAN, nigdy nie wystawiaj na internet. Pierwsze pobranie to około 54 MB."
+
+[tr-tr]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI, TerraMaster NAS'ınız için bir OpenAPI belge görüntüleyicisidir: tek bir kapsayıcıda bir OpenAPI (Swagger) açıklamasını etkileşimli API belgesi olarak gösterir. Resmi Swagger UI kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Durumsuzdur ve hiç veri saklamaz: üst çubuğa bir OpenAPI açıklamasının URL'sini girin; varsayılan olarak herkese açık Petstore örneği gösterilir. Tarayıcınız açıklamayı doğrudan alır, bu nedenle API sunucusu tarayıcıdan erişilebilir olmalı ve çapraz kaynak isteklerine (CORS) izin vermelidir. Görüntüleyici giriş gerektirmez ve bağlantı düz HTTP'dir, bu nedenle porta erişebilen herkes onu açabilir. Yalnızca güvenilir LAN'da kullanın, asla internete açmayın. İlk indirme yaklaşık 54 MB'dir."
+
+[ru-ru]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI — это средство просмотра документации OpenAPI для вашего TerraMaster NAS: оно отображает описание OpenAPI (Swagger) как интерактивную документацию API в одном контейнере. Упаковано из официального образа контейнера Swagger UI (Apache-2.0). Оно не хранит состояние и никаких данных: введите URL описания OpenAPI в верхней панели; по умолчанию показывается публичный пример Petstore. Браузер получает описание напрямую, поэтому сервер API должен быть доступен из браузера и разрешать междоменные запросы (CORS). Просмотр не требует входа, а соединение — обычный HTTP, поэтому любой, кто может достичь порта, может его открыть. Только доверенная локальная сеть, никогда не открывайте доступ из интернета. Первая загрузка — около 54 МБ."
+
+[pt-pt]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "O Swagger UI é um visualizador de documentação OpenAPI para o seu NAS TerraMaster: apresenta uma descrição OpenAPI (Swagger) como documentação de API interativa num único contentor. Empacotado a partir da imagem de contentor oficial do Swagger UI (Apache-2.0). Não tem estado e não guarda dados: introduza o URL de uma descrição OpenAPI na barra superior; por predefinição é mostrado o exemplo público Petstore. O navegador obtém a descrição diretamente, pelo que o servidor da API tem de estar acessível a partir do navegador e permitir pedidos cross-origin (CORS). O visualizador não requer início de sessão e a ligação é HTTP simples, pelo que qualquer pessoa que consiga alcançar a porta o pode abrir. Apenas LAN de confiança, nunca o exponha à Internet. O primeiro download é de cerca de 54 MB."
+
+[cs-cz]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI je prohlížeč dokumentace OpenAPI pro váš TerraMaster NAS: v jednom kontejneru vykresluje popis OpenAPI (Swagger) jako interaktivní dokumentaci API. Zabaleno z oficiálního obrazu kontejneru Swagger UI (Apache-2.0). Je bezstavový a neukládá žádná data: zadejte URL popisu OpenAPI do horního řádku; ve výchozím nastavení se zobrazuje veřejný příklad Petstore. Prohlížeč načítá popis přímo, takže server API musí být z prohlížeče dostupný a musí povolovat požadavky cross-origin (CORS). Prohlížeč nevyžaduje přihlášení a připojení je prosté HTTP, takže jej může otevřít kdokoli, kdo se dostane na port. Pouze důvěryhodná LAN, nikdy nevystavujte internetu. První stažení je asi 54 MB."
+
+[da-dk]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI er en OpenAPI-dokumentationsviser til din TerraMaster NAS: Den viser en OpenAPI-(Swagger-)beskrivelse som interaktiv API-dokumentation i en enkelt container. Pakket fra det officielle Swagger UI-containerimage (Apache-2.0). Den er tilstandsløs og gemmer ingen data: Indtast URL'en til en OpenAPI-beskrivelse i den øverste bjælke; som standard vises det offentlige Petstore-eksempel. Din browser henter beskrivelsen direkte, så API-serveren skal være tilgængelig fra browseren og tillade cross-origin-anmodninger (CORS). Viseren kræver ingen login, og forbindelsen er almindelig HTTP, så alle, der kan nå porten, kan åbne den. Kun pålideligt LAN, udsæt det aldrig for internettet. Den første download er omkring 54 MB."
+
+[nl-nl]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI is een OpenAPI-documentatieviewer voor uw TerraMaster NAS: het geeft een OpenAPI-(Swagger-)beschrijving weer als interactieve API-documentatie in één container. Verpakt vanuit de officiële Swagger UI-containerimage (Apache-2.0). Het is stateless en slaat geen gegevens op: voer de URL van een OpenAPI-beschrijving in de bovenbalk in; standaard wordt het openbare Petstore-voorbeeld getoond. Uw browser haalt de beschrijving rechtstreeks op, dus de API-server moet vanuit de browser bereikbaar zijn en cross-origin-verzoeken (CORS) toestaan. De viewer vereist geen login en de verbinding is gewone HTTP, dus iedereen die de poort kan bereiken kan hem openen. Alleen vertrouwd LAN, stel het nooit bloot aan internet. De eerste download is ongeveer 54 MB."
+
+[nb-no]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI er en OpenAPI-dokumentasjonsviser for din TerraMaster NAS: Den viser en OpenAPI-(Swagger-)beskrivelse som interaktiv API-dokumentasjon i én enkelt container. Pakket fra det offisielle Swagger UI-containerbildet (Apache-2.0). Den er tilstandsløs og lagrer ingen data: Skriv inn URL-en til en OpenAPI-beskrivelse i den øverste linjen; som standard vises det offentlige Petstore-eksempelet. Nettleseren henter beskrivelsen direkte, så API-serveren må være tilgjengelig fra nettleseren og tillate cross-origin-forespørsler (CORS). Viseren krever ingen pålogging, og tilkoblingen er vanlig HTTP, så alle som kan nå porten kan åpne den. Kun pålitelig LAN, eksponer det aldri for internett. Den første nedlastingen er omtrent 54 MB."
+
+[sv-se]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI är en OpenAPI-dokumentationsvisare för din TerraMaster NAS: Den visar en OpenAPI-(Swagger-)beskrivning som interaktiv API-dokumentation i en enda container. Paketerad från den officiella Swagger UI-containeravbilden (Apache-2.0). Den är tillståndslös och lagrar inga data: Ange URL:en till en OpenAPI-beskrivning i den övre raden; som standard visas det offentliga Petstore-exemplet. Din webbläsare hämtar beskrivningen direkt, så API-servern måste vara nåbar från webbläsaren och tillåta cross-origin-förfrågningar (CORS). Visaren kräver ingen inloggning och anslutningen är vanlig HTTP, så alla som kan nå porten kan öppna den. Endast betrott LAN, exponera det aldrig för internet. Den första nedladdningen är cirka 54 MB."
+
+[el-gr]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Το Swagger UI είναι ένα εργαλείο προβολής τεκμηρίωσης OpenAPI για το TerraMaster NAS σας: εμφανίζει μια περιγραφή OpenAPI (Swagger) ως διαδραστική τεκμηρίωση API σε ένα μόνο κοντέινερ. Συσκευασμένο από την επίσημη εικόνα κοντέινερ Swagger UI (Apache-2.0). Δεν διατηρεί κατάσταση και δεν αποθηκεύει δεδομένα: εισαγάγετε τη διεύθυνση URL μιας περιγραφής OpenAPI στην επάνω γραμμή· από προεπιλογή εμφανίζεται το δημόσιο παράδειγμα Petstore. Το πρόγραμμα περιήγησης ανακτά την περιγραφή απευθείας, οπότε ο διακομιστής API πρέπει να είναι προσβάσιμος από το πρόγραμμα περιήγησης και να επιτρέπει αιτήματα cross-origin (CORS). Το εργαλείο προβολής δεν απαιτεί σύνδεση και η σύνδεση είναι απλό HTTP, οπότε όποιος μπορεί να φτάσει στη θύρα μπορεί να το ανοίξει. Μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο. Η πρώτη λήψη είναι περίπου 54 MB."
+
+[ro-ro]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI este un vizualizator de documentație OpenAPI pentru NAS-ul dvs. TerraMaster: afișează o descriere OpenAPI (Swagger) ca documentație API interactivă într-un singur container. Împachetat din imaginea oficială de container Swagger UI (Apache-2.0). Nu are stare și nu stochează date: introduceți URL-ul unei descrieri OpenAPI în bara de sus; în mod implicit este afișat exemplul public Petstore. Browserul preia descrierea direct, astfel încât serverul API trebuie să fie accesibil din browser și să permită cereri cross-origin (CORS). Vizualizatorul nu necesită conectare, iar conexiunea este HTTP simplu, astfel încât oricine poate ajunge la port îl poate deschide. Doar LAN de încredere, nu îl expuneți niciodată la internet. Prima descărcare este de aproximativ 54 MB."
+
+[th-th]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI คือตัวแสดงเอกสาร OpenAPI สำหรับ TerraMaster NAS ของคุณ: แสดงคำอธิบาย OpenAPI (Swagger) เป็นเอกสาร API แบบโต้ตอบในคอนเทนเนอร์เดียว บรรจุจากอิมเมจคอนเทนเนอร์ Swagger UI อย่างเป็นทางการ (Apache-2.0) ไม่มีสถานะและไม่เก็บข้อมูลใด ๆ: ป้อน URL ของคำอธิบาย OpenAPI ในแถบด้านบน ค่าเริ่มต้นจะแสดงตัวอย่าง Petstore สาธารณะ เบราว์เซอร์ของคุณดึงคำอธิบายโดยตรง ดังนั้นเซิร์ฟเวอร์ API ต้องเข้าถึงได้จากเบราว์เซอร์และอนุญาตคำขอข้ามต้นทาง (CORS) ตัวแสดงไม่ต้องเข้าสู่ระบบและการเชื่อมต่อเป็น HTTP ธรรมดา ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้จะเปิดได้ ใช้เฉพาะ LAN ที่เชื่อถือได้เท่านั้น อย่าเปิดเผยสู่อินเทอร์เน็ต การดาวน์โหลดครั้งแรกประมาณ 54 MB"
+
+[vi-vn]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI là trình xem tài liệu OpenAPI cho NAS TerraMaster của bạn: nó hiển thị mô tả OpenAPI (Swagger) dưới dạng tài liệu API tương tác trong một container duy nhất. Được đóng gói từ image container Swagger UI chính thức (Apache-2.0). Nó không lưu trạng thái và không lưu dữ liệu: nhập URL của mô tả OpenAPI vào thanh trên cùng; mặc định ví dụ Petstore công khai sẽ được hiển thị. Trình duyệt của bạn tải mô tả trực tiếp, vì vậy máy chủ API phải truy cập được từ trình duyệt và cho phép yêu cầu cross-origin (CORS). Trình xem không cần đăng nhập và kết nối là HTTP thuần, nên bất kỳ ai đến được cổng đều có thể mở. Chỉ dùng trong LAN tin cậy, không bao giờ mở ra Internet. Lần tải đầu tiên khoảng 54 MB."
+
+[id-id]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI adalah penampil dokumentasi OpenAPI untuk NAS TerraMaster Anda: ia menampilkan deskripsi OpenAPI (Swagger) sebagai dokumentasi API interaktif dalam satu kontainer. Dikemas dari image kontainer resmi Swagger UI (Apache-2.0). Ia stateless dan tidak menyimpan data: masukkan URL deskripsi OpenAPI di bilah atas; secara default contoh publik Petstore ditampilkan. Browser Anda mengambil deskripsi secara langsung, jadi server API harus dapat dijangkau dari browser dan mengizinkan permintaan cross-origin (CORS). Penampil tidak memerlukan login dan koneksinya HTTP biasa, jadi siapa pun yang dapat mencapai port dapat membukanya. Hanya LAN tepercaya, jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 54 MB."
+
+[ar-sa]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI هو عارض لوثائق OpenAPI لجهاز TerraMaster NAS الخاص بك: يعرض وصف OpenAPI (Swagger) كوثائق API تفاعلية في حاوية واحدة. مُعبأ من صورة حاوية Swagger UI الرسمية (Apache-2.0). لا يحتفظ بحالة ولا يخزن أي بيانات: أدخل عنوان URL لوصف OpenAPI في الشريط العلوي؛ ويظهر افتراضيًا مثال Petstore العام. يجلب متصفحك الوصف مباشرة، لذا يجب أن يكون خادم API قابلًا للوصول من المتصفح وأن يسمح بطلبات cross-origin (CORS). لا يتطلب العارض تسجيل دخول والاتصال HTTP عادي، لذا يمكن لأي شخص يصل إلى المنفذ فتحه. للشبكة المحلية الموثوقة فقط، ولا تعرضه للإنترنت أبدًا. التنزيل الأول حوالي 54 MB."
+
+[he-il]
+name = "Swagger UI"
+auth = "__PUBLISHER__"
+descript = "Swagger UI הוא מציג תיעוד OpenAPI עבור ה-NAS של TerraMaster: הוא מציג תיאור OpenAPI (Swagger) כתיעוד API אינטראקטיבי במיכל יחיד. נארז מתמונת המיכל הרשמית של Swagger UI (Apache-2.0). הוא חסר מצב ואינו שומר נתונים: הזינו את כתובת ה-URL של תיאור OpenAPI בסרגל העליון; כברירת מחדל מוצגת דוגמת Petstore הציבורית. הדפדפן שלכם מביא את התיאור ישירות, ולכן שרת ה-API חייב להיות נגיש מהדפדפן ולאפשר בקשות cross-origin (CORS). המציג אינו דורש כניסה והחיבור הוא HTTP רגיל, כך שכל מי שיכול להגיע לפורט יכול לפתוח אותו. רק ברשת מקומית מהימנה, לעולם אל תחשפו לאינטרנט. ההורדה הראשונה היא כ-54 MB."

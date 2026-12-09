@@ -1,0 +1,70 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Swagger UI image (swaggerapi/swagger-ui
+    # on Docker Hub, the project's own image),
+    # version-pinned to the v5.36.0 release for both
+    # amd64 and arm64 (verified from the registry
+    # manifest list), not latest.
+    image: swaggerapi/swagger-ui:v5.36.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    # No volumes are mounted on purpose. Swagger UI is
+    # stateless: it is a collection of HTML, JavaScript
+    # and CSS assets baked into the image and served by
+    # nginx, and it keeps no database or configuration
+    # of its own. Binding an empty TOS data folder over
+    # the web root would hide the UI and the container
+    # would serve nothing, so no data volume is mounted
+    # (same shape as the Adminer package). The API
+    # description to display is chosen in the browser:
+    # enter an OpenAPI URL in the top bar. By default
+    # the public Petstore example
+    # is shown. The browser fetches the description
+    # directly, so the API server must be reachable from
+    # the browser and allow cross-origin requests (CORS)
+    # or be served from the same origin.
+    # Web UI port only (8080 inside the container):
+    # the documentation UI is served from this one
+    # port. The image also exposes 80/tcp in its
+    # metadata, but nginx listens on PORT=8080 (the
+    # image default, kept here), so 80 is not
+    # published and serves nothing.
+    ports:
+      - "18160:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Keep the image defaults explicit: nginx listens
+      # on 8080 and no fixed API description URL is
+      # baked in, so each user picks their own in the
+      # browser. No credential is packaged and the UI
+      # itself needs no login.
+      - PORT=8080
+      - SWAGGER_JSON_URL=
+    # There is no login and the connection is plain
+    # HTTP, so anyone who can reach the port can open
+    # the viewer and use "Try it out" against APIs
+    # reachable from their browser — trusted LAN only,
+    # never expose it to the internet (see the .lang,
+    # disclosed in all 26 languages).
+    healthcheck:
+      # The image ships no healthcheck of its own, so
+      # the compose adds one: / answers 200 once nginx
+      # is up. The image is Alpine-based and ships
+      # busybox wget (verified live). Proxy variables
+      # are unset first so the probe always goes
+      # directly to loopback even if the host
+      # environment defines a proxy. Verified live:
+      # exit 0 against the running server, exit 1
+      # against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; wget -q -O /dev/null http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18160
+    protocol: http
